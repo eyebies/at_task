@@ -1,0 +1,7 @@
+fold,scenario,subgroup,threshold
+1,Global,ALL,0.43549770504313723
+1,Class_Specific,BF,0.4807657674089101
+1,Class_Specific,WF,0.3796776896072498
+2,Global,ALL,0.4368064740248312
+2,Class_Specific,BF,0.47607801228934554
+2,Class_Specific,WF,0.3689554838162228
